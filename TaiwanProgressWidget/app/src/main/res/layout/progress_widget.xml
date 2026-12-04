@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp"
+    android:background="@drawable/widget_background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="TAIWAN APPLICATION" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="12sp" />
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Connecting…" android:textColor="#B8D7C5" android:textSize="10sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="bottom" android:layout_marginTop="12dp">
+        <TextView android:id="@+id/progress_percent" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="—%" android:textColor="#72D6A0" android:textSize="32sp" android:textStyle="bold" />
+        <TextView android:id="@+id/completed_count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="— / — done" android:textColor="#FFFFFF" android:textSize="12sp" android:layout_marginBottom="5dp" />
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progress_bar" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="8dp"
+        android:max="100" android:progress="0" android:progressTint="#72D6A0" android:progressBackgroundTint="#38505E" />
+    <TextView android:id="@+id/status_counts" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Completed —   In progress —   Not started —" android:textColor="#D4E0E7" android:textSize="10sp" android:layout_marginTop="8dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="NEXT MILESTONE"
+        android:textColor="#9DB2C0" android:textSize="9sp" android:textStyle="bold" android:layout_marginTop="12dp" />
+    <TextView android:id="@+id/next_task" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Loading your next task…" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold" android:maxLines="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/next_date" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="" android:textColor="#B8C8D2" android:textSize="10sp" />
+        <TextView android:id="@+id/refresh" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="↻ Refresh" android:textColor="#72D6A0" android:textStyle="bold" android:textSize="11sp" android:padding="6dp" />
+    </LinearLayout>
+</LinearLayout>
