@@ -1,0 +1,9 @@
+{
+  "name": "Taiwan Application Progress",
+  "short_name": "Taiwan Progress",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef3f8",
+  "theme_color": "#14243a",
+  "icons": []
+}
