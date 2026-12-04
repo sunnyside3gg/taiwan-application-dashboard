@@ -2,7 +2,7 @@
 const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSdPAarcK0j5YbWgu8fVvT6N6LWLGCTweTWigTrUUIIOPtSKLWL31CVF77OIdfWqg/pub?gid=1088506791&single=true&output=csv";
 
 function parseCSV(text) {
-  return text.trim().split(/\\r?\\n/).slice(1).map(line => {
+  return text.trim().split(/\r?\\n/).slice(1).map(line => {
     const cells = line.match(/(?:^|,)(?:\"((?:[^"]|\"\")*)\"|([^,]*))/g) || [];
     return cells.map(c => c.replace(/^,/, "").replace(/^\"|\"$/g, "").replace(/\"\"/g, '\"'));
   });
